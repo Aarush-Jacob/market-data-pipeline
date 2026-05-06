@@ -1,0 +1,8 @@
+config.py
+__pycache__/
+*.pyc
+data/tableau_data/
+data/market_data.csv
+data/*.log
+.DS_Store
+*.egg-info/
